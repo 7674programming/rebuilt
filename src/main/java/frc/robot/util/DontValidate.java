@@ -6,6 +6,7 @@ import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;
 import java.lang.annotation.Target;
 
+// Largely, don't touch...
 @Retention(RetentionPolicy.RUNTIME)
 @Target(ElementType.TYPE)
 @Inherited
@@ -14,7 +15,7 @@ import java.lang.annotation.Target;
  * This can be done for the following reasons...
  * "inoperable" -> This subsystem cant have errors handleable by the interface
  * "failsafe" -> This subsystem has failsafes built in
- * "dont_wanna" -> You just dont want error recovery
+ * "dont_wanna" -> You just dont want error recovery (Use for non-native things...)
  */
 public @interface DontValidate {
     String value() default "inoperable";
